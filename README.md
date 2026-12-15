@@ -152,13 +152,6 @@ me.say_hi()
 
 ---
 
-## 📈 Contribution Activity
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Divyansh-1210&bg_color=1a1b27&color=628fdb&line=6ad3f7&point=ffffff&area=true&hide_border=true" alt="Contribution Activity Graph" />
-</div>
-
----
 
 ## 🏆 GitHub Trophies
 
